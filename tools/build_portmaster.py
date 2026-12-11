@@ -50,6 +50,8 @@ def main() -> None:
     (port_dir / "conf" / ".keep").write_text("")
     write_lf(PM / "port.json", port_dir / "port.json")
     shutil.copy2(PM / "screenshot.png", port_dir / "screenshot.png")
+    shutil.copy2(PM / "gameinfo.xml", port_dir / "gameinfo.xml")
+    shutil.copy2(PM / "README.md", port_dir / "README.md")
     if (PM / "licenses").is_dir():
         shutil.copytree(PM / "licenses", port_dir / "licenses")
 

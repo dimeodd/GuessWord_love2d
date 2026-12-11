@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "guessword.zip",
+  "items": [
+    "Guess Word.sh",
+    "guessword/"
+  ],
+  "items_opt": null,
+  "attr": {
+    "title": "Guess Word",
+    "desc": "Guess the hidden word one letter at a time before you run out of tries.",
+    "inst": "Ready to run.",
+    "genres": ["puzzle"],
+    "porter": ["DimeOdd"],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": ["aarch64", "x86_64"]
+  }
+}
