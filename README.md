@@ -1,6 +1,17 @@
 # Guess Word — LÖVE edition
 
-Port of the MonoGame project in `../GuessWord` to [LÖVE](https://love2d.org) 11.5.
+Port of the MonoGame project [Guess Word MG](https://github.com/dimeodd/Quiz-Game-MG) to [LÖVE](https://love2d.org) 11.5.
+
+## Controls
+
+| Button | Keyboard | Action |
+|--|--|--|
+| D-Pad Up | Up arrow | Up |
+| D-Pad Down | Down arrow | Down |
+| D-Pad Left | Left arrow | Left |
+| D-Pad Right | Right arrow  | Right |
+| A | Enter | Accept |
+| B | Esc | Back |
 
 ## Run
 
@@ -16,7 +27,7 @@ Smoke test (plays through every screen, saves `smoke_*.png` to `%APPDATA%\LOVE\G
 
 ## Handheld (muOS / PortMaster)
 
-Build with `python tools/build_portmaster.py`, then follow [INSTALL-HANDHELD.md](INSTALL-HANDHELD.md).
+Build with `python tools/build_portmaster.py`
 
 ## Layout
 
@@ -36,3 +47,8 @@ Build with `python tools/build_portmaster.py`, then follow [INSTALL-HANDHELD.md]
 | `src/i18n.lua`, `src/lang/*.lua` | `Resources.resx`, `Resources.ru.resx` |
 
 Not ported (unused by the game): particles, collisions, animations, sound, `DevState`, `TestUIState`, the Legacy UI.
+
+
+## AI usage
+
+AI was used to convert my C# project to Love2d.
