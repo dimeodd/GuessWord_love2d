@@ -1,7 +1,4 @@
 #!/bin/bash
-# PortMaster launcher for Guess Word (LÖVE 11.5), based on the PortMaster Love2d template.
-# Must keep LF line endings: CRLF gives a black screen and no log.
-
 XDG_DATA_HOME=${XDG_DATA_HOME:-$HOME/.local/share}
 
 if [ -d "/opt/system/Tools/PortMaster/" ]; then
@@ -17,6 +14,9 @@ fi
 source $controlfolder/control.txt
 [ -f "${controlfolder}/mod_${CFW_NAME}.txt" ] && source "${controlfolder}/mod_${CFW_NAME}.txt"
 get_controls
+
+# PortMaster launcher for Guess Word (LÖVE 11.5), based on the PortMaster Love2d template.
+# Must keep LF line endings: CRLF gives a black screen and no log.
 
 GAMEDIR=/$directory/ports/guessword
 CONFDIR="$GAMEDIR/conf/"
